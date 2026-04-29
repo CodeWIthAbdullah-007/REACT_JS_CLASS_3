@@ -1,41 +1,16 @@
-# REACT_JS_CLASS_3
-# 🚀 REACT_JS_CLASS_3
+# React + Vite
 
-Welcome to the **REACT_JS_CLASS_3** project! 🎯  
-This project is designed to help you master core React concepts step by step.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
----
+Currently, two official plugins are available:
 
-## 📌 Features
-- ⚛️ Functional Components
-- 🔁 Props Handling
-- 🎯 State Management
-- 🧩 Reusable UI Components
-- 📦 Clean Project Structure
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
----
+## React Compiler
 
-## 🛠️ Tech Stack
-- ⚛️ React JS
-- 🌐 JavaScript (ES6+)
-- 🎨 CSS3
-- ⚡ Vite / CRA (optional setup)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
----
+## Expanding the ESLint configuration
 
-## 📂 Project Purpose
-This project is part of a React learning series aimed at building strong fundamentals by practicing real-world component-based architecture.
-
----
-
-## 🚀 Getting Started
-```bash
-npm install
-npm run dev
-👨‍💻 Author
-
-Built with ❤️ for learning React step by step.
-
-📈 Goal
-
-To improve React skills by building practical UI components and understanding how data flows in modern frontend applications.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
